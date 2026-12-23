@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: googleapis/release-please-action@v4
+      - uses: googleapis/release-please-action@v5
         id: release-please
         with:
           token: ${{secrets.RELEASE_PLEASE_GITHUB_TOKEN}}
@@ -35,12 +35,12 @@ jobs:
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Setup Node
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
           registry-url: 'https://registry.npmjs.org'
 
       - name: Install Dependencies
@@ -52,5 +52,5 @@ jobs:
       # Release Please has already incremented versions and published tags,
       # so we just need to publish all unpublished versions to NPM here.
       - name: Publish to NPM
-        run: npx lerna publish from-package --no-push --no-private --yes
+        run: npm exec --no -- lerna publish from-package --no-push --no-private --yes
         timeout-minutes: 2
