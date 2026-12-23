@@ -62,8 +62,18 @@ describe('ui/Notifications', () => {
     });
 
     describe('read state styling', () => {
-      const readColor = 'var(--fgColor-disabled)';
-      const unreadColor = 'var(--fgColor-default)';
+      const readColor = 'rgb(100, 100, 100)';
+      const unreadColor = 'rgb(10, 10, 10)';
+
+      beforeAll(() => {
+        document.documentElement.style.setProperty('--fgColor-disabled', readColor);
+        document.documentElement.style.setProperty('--fgColor-default', unreadColor);
+      });
+
+      afterAll(() => {
+        document.documentElement.style.removeProperty('--fgColor-disabled');
+        document.documentElement.style.removeProperty('--fgColor-default');
+      });
 
       it('applies read style when isItemRead returns true', () => {
         const notifications = createNotificationList(1);
