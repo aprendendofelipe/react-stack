@@ -29,7 +29,7 @@
   "dependencies": {
     "@axiomhq/js": "2.0.0",
     "@barso/helpers": "^0.5.2",
-    "@vercel/functions": "3.11.3",
+    "@vercel/functions": "4.0.7",
     "pino": "10.4.0"
   },
   "author": "aprendendofelipe",
