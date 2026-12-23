@@ -3,7 +3,7 @@ import rehypeExternalLinks from 'rehype-external-links';
 /**
  * @param {Object} [params]
  * @param {(url?: string) => boolean} [params.shouldAddNofollow] - Returns `true` to add `nofollow`. Defaults to always `true`.
- * @param {import('rehype-external-links').Options} [params.options] - Options passed to `rehype-external-links`.
+ * @param {Readonly<Record<string, unknown>>} [params.options] - Options passed to `rehype-external-links`.
  * @returns {import('bytemd').BytemdPlugin}
  */
 export function externalLinksPlugin({ shouldAddNofollow = () => true, options = {} } = {}) {
