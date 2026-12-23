@@ -34,7 +34,7 @@
   "dependencies": {
     "@barso/helpers": "^0.5.2",
     "@barso/hooks": "^0.2.2",
-    "validation-br": "^1.6.4"
+    "validation-br": "^1.6.5"
   },
   "peerDependencies": {
     "react": ">=18.2.0"
