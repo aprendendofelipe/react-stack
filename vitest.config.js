@@ -12,6 +12,7 @@ const config = createConfig({
   },
   test: {
     environment: 'jsdom',
+    pool: 'vmThreads',
     setupFiles: ['tests/setup.js'],
   },
 });

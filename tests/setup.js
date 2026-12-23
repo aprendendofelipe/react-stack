@@ -9,6 +9,8 @@ if (typeof document !== 'undefined') {
   };
 
   Object.defineProperty(window, 'matchMedia', {
+    writable: true,
+    configurable: true,
     value: vi.fn().mockReturnValue({
       addListener: vi.fn(),
       removeListener: vi.fn(),
