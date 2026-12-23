@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.1.11](https://github.com/aprendendofelipe/react-stack/compare/markdown-example-v0.1.10...markdown-example-v0.1.11) (2026-12-23)
+
+
+### Features
+
+* update dependencies ([65b9f93](https://github.com/aprendendofelipe/react-stack/commit/65b9f93e983950e0f1f62f08d8d9731fbacb4183))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @barso/ui bumped from 0.7.2 to 0.7.3
+
 ## [0.1.10](https://github.com/aprendendofelipe/react-stack/compare/markdown-example-v0.1.9...markdown-example-v0.1.10) (2026-11-23)
 
 

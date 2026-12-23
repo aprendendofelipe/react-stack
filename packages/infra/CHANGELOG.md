@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/aprendendofelipe/react-stack/compare/infra-v0.2.2...infra-v0.2.3) (2026-12-23)
+
+
+### Features
+
+* update dependencies ([65b9f93](https://github.com/aprendendofelipe/react-stack/commit/65b9f93e983950e0f1f62f08d8d9731fbacb4183))
+
 ## [0.2.2](https://github.com/aprendendofelipe/react-stack/compare/infra-v0.2.1...infra-v0.2.2) (2026-11-23)
 
 
