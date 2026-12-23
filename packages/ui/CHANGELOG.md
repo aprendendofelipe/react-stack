@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.3](https://github.com/aprendendofelipe/react-stack/compare/ui-v0.7.2...ui-v0.7.3) (2026-12-23)
+
+
+### Features
+
+* update dependencies ([65b9f93](https://github.com/aprendendofelipe/react-stack/commit/65b9f93e983950e0f1f62f08d8d9731fbacb4183))
+
 ## [0.7.2](https://github.com/aprendendofelipe/react-stack/compare/ui-v0.7.1...ui-v0.7.2) (2026-11-20)
 
 

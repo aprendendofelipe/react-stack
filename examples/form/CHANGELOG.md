@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.3.12](https://github.com/aprendendofelipe/react-stack/compare/form-example-v0.3.11...form-example-v0.3.12) (2026-12-23)
+
+
+### Features
+
+* update dependencies ([65b9f93](https://github.com/aprendendofelipe/react-stack/commit/65b9f93e983950e0f1f62f08d8d9731fbacb4183))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @barso/forms bumped from 0.5.2 to 0.5.3
+    * @barso/ui bumped from 0.7.2 to 0.7.3
+
 ## [0.3.11](https://github.com/aprendendofelipe/react-stack/compare/form-example-v0.3.10...form-example-v0.3.11) (2026-11-23)
 
 

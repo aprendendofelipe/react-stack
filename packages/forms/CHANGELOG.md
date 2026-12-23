@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.3](https://github.com/aprendendofelipe/react-stack/compare/forms-v0.5.2...forms-v0.5.3) (2026-12-23)
+
+
+### Features
+
+* update dependencies ([65b9f93](https://github.com/aprendendofelipe/react-stack/commit/65b9f93e983950e0f1f62f08d8d9731fbacb4183))
+
 ## [0.5.2](https://github.com/aprendendofelipe/react-stack/compare/forms-v0.5.1...forms-v0.5.2) (2026-11-23)
 
 
