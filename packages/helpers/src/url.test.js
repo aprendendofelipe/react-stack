@@ -1,3 +1,4 @@
+// @vitest-environment node
 import { isTrustedDomain, replaceParams, tryParseUrl } from '.';
 
 describe('helpers/url', () => {
@@ -452,8 +453,22 @@ describe('helpers/url', () => {
       expect(result).toStrictEqual(input);
     });
 
-    it('should return a URL object for a relative URL', () => {
+    it('should return a URL object for a relative URL using fallback baseUrl', () => {
       const result = tryParseUrl('/about');
+      expect(result.href).toBe('https://www.tabnews.com.br/about');
+    });
+
+    it('should return a URL object for a relative URL using location.origin', async ({ onTestFinished }) => {
+      onTestFinished(() => {
+        vi.unstubAllGlobals();
+        vi.resetModules();
+      });
+
+      vi.stubGlobal('location', { origin: 'http://localhost:3000' });
+      vi.resetModules();
+
+      const { tryParseUrl: tryParseUrlWithLocation } = await import('.');
+      const result = tryParseUrlWithLocation('/about');
       expect(result.href).toBe('http://localhost:3000/about');
     });
 
