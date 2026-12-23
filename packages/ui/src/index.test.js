@@ -1,4 +1,3 @@
-/* eslint-disable import/namespace */
 import * as ui from '.';
 import * as document from './_document';
 import * as markdown from './Markdown';
